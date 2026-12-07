@@ -20,7 +20,7 @@ def preprocess(review):
     review_tokens=word_tokenize(review_pun_num_removed)
 
     # Remove stop words
-    stop_words=stopwords.words('English')
+    stop_words=stopwords.words('english')
     review_tokens_stopwords_removed=[token for token in review_tokens if token not in stop_words]
 
     # Lemmatization 
